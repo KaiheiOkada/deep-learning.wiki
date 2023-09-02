@@ -39,6 +39,8 @@ conda activate myenv
 ## Pytorch
 ### Pytorchのインストール
 [Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択し，仮想環境中でRun this commandを実行する．
+ただし，このコマンドでは最新のもの(ver.2.0.1)がインストールされるので注意する．
+たとえば，yolov7はver.1.X.Xでしか動かなかったはずです．
 ```
 conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia
 ```
