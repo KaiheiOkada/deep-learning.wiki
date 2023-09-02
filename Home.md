@@ -1,5 +1,6 @@
 # Anacondaで仮想環境を作成し，PytorchのGPUバージョンをインストールする方法
-今回，前提となる環境はOSがUbuntu20.04, GPUがNVIDIA GEFORCE RTX 2080Tiです．  
+今回，前提となる環境はOSがUbuntu20.04, GPUがNVIDIA GEFORCE RTX 2080Tiです． 
+研究室内の3080Ti, 3090, 4090で検証済みです．
 windowsもおおまかな手順は同様です．
 
 ## Anaconda
@@ -58,5 +59,6 @@ print(torch.cuda.is_available())
 pytorchのインストールに失敗した場合は仮想環境を作り直して，別のバージョンをインストールしてみてください．  
 以前のバージョンは[previous version](https://pytorch.org/get-started/previous-versions/)からインストールできます．  
 バージョン，conda，linuxに該当するものを注意して選んでください．  
+v1.13.1, conda, cuda11.7が良いかもしれません．
 conda環境中では`pip install`ではなく`conda install`を利用してください．  
-[pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)で学習するのもありかもしれません．
+[pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)があります．
