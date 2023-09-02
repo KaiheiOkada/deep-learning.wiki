@@ -63,4 +63,4 @@ pytorchのインストールに失敗した場合は仮想環境を作り直し�
 バージョン，conda，linuxに該当するものを注意して選んでください．  
 v1.13.1, conda, cuda11.7が良いかもしれません．  
 conda環境中では`pip install`ではなく`conda install`を利用してください．  
-[pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)があります．
+[pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)で基本的なことは勉強できます．
