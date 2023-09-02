@@ -54,8 +54,9 @@ import torch
 print(torch.cuda.is_available())
 # Trueが返ってきたら成功，Falseが返ってきたら失敗．
 ```
-### 注意点
+### 注意点など
 pytorchのインストールに失敗した場合は仮想環境を作り直して，別のバージョンをインストールしてみてください．  
 以前のバージョンは[previous version](https://pytorch.org/get-started/previous-versions/)からインストールできます．  
 バージョン，conda，linuxに該当するものを注意して選んでください．  
 conda環境中では`pip install`ではなく`conda install`を利用してください．  
+[pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)で学習するのもありかもしれません．
