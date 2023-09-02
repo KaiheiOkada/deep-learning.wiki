@@ -38,7 +38,7 @@ conda activate myenv
 ```
 ## Pytorch
 ### Pytorchのインストール
-[Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択し，仮想環境中でRun this commandを実行する．
+[Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択し，仮想環境中でRun this commandを実行する．  
 ただし，このコマンドでは最新のもの(ver.2.0.1)がインストールされるので注意する．  
 たとえば，yolov7はver.1.X.Xでしか動かなかったはずです．  
 ```
@@ -61,6 +61,6 @@ print(torch.cuda.is_available())
 pytorchのインストールに失敗した場合は仮想環境を作り直して，別のバージョンをインストールしてみてください．  
 以前のバージョンは[previous version](https://pytorch.org/get-started/previous-versions/)からインストールできます．  
 バージョン，conda，linuxに該当するものを注意して選んでください．  
-v1.13.1, conda, cuda11.7が良いかもしれません．
+v1.13.1, conda, cuda11.7が良いかもしれません．  
 conda環境中では`pip install`ではなく`conda install`を利用してください．  
 [pytorchの日本語チュートリアル](https://yutaroogawa.github.io/pytorch_tutorials_jp/)があります．
