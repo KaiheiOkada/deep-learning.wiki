@@ -1,6 +1,4 @@
-Welcome to the deep-learning wiki!
-
-## Anacondaで仮想環境を作成し，PytorchのGPUバージョンをインストールする方法
+# Anacondaで仮想環境を作成し，PytorchのGPUバージョンをインストールする方法
 今回，前提となる環境はOSがUbuntu20.04, GPUがNVIDIA GEFORCE RTX 2080Tiです．windowsもおおまかな手順は同様です．
 
 ## Anaconda
