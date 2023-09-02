@@ -25,7 +25,9 @@ Linuxの64-Bit (x86) Installer (1015.6 MB)をクリックしインストーラ�
 cd Downloads
 bash Anaconda3-2023.07-1-Linux-x86_64.sh
 ```
-インストールが完了したら新しく端末を立ち上げ，Anacondaによりpythonの仮想環境を作成します．pythonのバージョンは3.8とします．myenvは各自の好きな名前にしてください．
+インストールが完了したら新しく端末を立ち上げ，Anacondaによりpythonの仮想環境を作成します．  
+pythonのバージョンは3.8とします．  
+myenvは各自の好きな名前にしてください．
 
 ```
 conda create --name myenv python=3.8
