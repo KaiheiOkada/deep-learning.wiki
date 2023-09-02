@@ -37,5 +37,25 @@ conda activate myenv
 ```
 ## Pytorch
 ### Pytorchのインストール
-[Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択する．
-[[https://github.com/KaiheiOkada/deep-learning/img/pytorch.png|alt=octocat]]
+[Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択し，仮想環境中でRun this commandを実行する．
+```
+conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia
+```
+[[https://github.com/KaiheiOkada/deep-learning/blob/main/img/pytorch.png|alt=octocat]]
+
+### インストールできたか確認
+以下のコマンドでpyhtonのコンソールに入る．
+```
+python
+```
+その後
+```python
+import torch
+print(torch.cuda.is_available())
+# Trueが返ってきたら成功，Falseが返ってきたら失敗．
+```
+### 注意点
+pytorchのインストールに失敗した場合は仮想環境を作り直して，別のバージョンをインストールしてみてください．  
+以前のバージョンは[previous version](https://pytorch.org/get-started/previous-versions/)からインストールできます．  
+バージョン，conda，linuxに該当するものを注意して選んでください．  
+conda環境中では`pip install`ではなく`conda install`を利用してください．  
