@@ -38,3 +38,4 @@ conda activate myenv
 ## Pytorch
 ### Pytorchのインストール
 [Pytorch](https://pytorch.org/)に移動し，下図のようにオプションを選択する．
+[[https://github.com/KaiheiOkada/deep-learning/img/pytorch.png|alt=octocat]]
